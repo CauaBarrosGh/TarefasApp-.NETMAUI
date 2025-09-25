@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TarefasApp.Views.MainPage"
+             Title="Minhas Tarefas">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Adicionar"
+                     Clicked="OnAdicionarClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid RowDefinitions="Auto, *">
+        <Label Grid.Row="0"
+               Text="Toque em uma tarefa para ver os detalhes."
+               Padding="15"
+               HorizontalTextAlignment="Center"/>
+
+        <CollectionView Grid.Row="1"
+                        x:Name="TarefasCollectionView"
+                        SelectionMode="Single"
+                        SelectionChanged="OnTarefaSelecionada">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="15" Margin="10,5" CornerRadius="10" BorderColor="LightGray">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Titulo}" FontAttributes="Bold" FontSize="Medium" />
+                            <Label Text="{Binding Descricao}" FontSize="Small" TextColor="Gray" />
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>
