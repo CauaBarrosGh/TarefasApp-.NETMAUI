@@ -1,32 +1,63 @@
-﻿// Local: Models/Tarefa.cs
+﻿using TarefasApp.ViewModels; 
 
 namespace TarefasApp.Models
 {
-    public class Tarefa
+    
+    public class Tarefa : ObservableObject
     {
-        /// <summary>
-        /// Identificador único para cada tarefa.
-        /// </summary>
-        public Guid Id { get; set; } = Guid.NewGuid();
+        private Guid _id = Guid.NewGuid();
+        public Guid Id
+        {
+            get => _id;
+            set
+            {
+                _id = value;
+                OnPropertyChanged(); 
+            }
+        }
 
-        /// <summary>
-        /// Título da tarefa.
-        /// </summary>
-        public string Titulo { get; set; }
+        private string _titulo;
+        public string Titulo
+        {
+            get => _titulo;
+            set
+            {
+                _titulo = value;
+                OnPropertyChanged(); 
+            }
+        }
 
-        /// <summary>
-        /// Descrição detalhada da tarefa.
-        /// </summary>
-        public string Descricao { get; set; }
+        private string _descricao;
+        public string Descricao
+        {
+            get => _descricao;
+            set
+            {
+                _descricao = value;
+                OnPropertyChanged();
+            }
+        }
 
-        /// <summary>
-        /// Data e hora em que a tarefa foi criada ou deve ser concluída.
-        /// </summary>
-        public DateTime DataCriacao { get; set; } = DateTime.Now;
+        private DateTime _dataCriacao = DateTime.Now;
+        public DateTime DataCriacao
+        {
+            get => _dataCriacao;
+            set
+            {
+                _dataCriacao = value;
+                OnPropertyChanged();
+            }
+        }
 
-        /// <summary>
-        /// Nível de prioridade (ex: Baixa, Média, Alta).
-        /// </summary>
-        public string Prioridade { get; set; }
+        private string _prioridade;
+        public string Prioridade
+        {
+            get => _prioridade;
+            set
+            {
+                _prioridade = value;
+                OnPropertyChanged();
+            }
+        }
     }
 }

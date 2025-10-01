@@ -1,11 +1,9 @@
-// Local: Views/DetalhePage.xaml.cs
-
 using TarefasApp.Models;
 using TarefasApp.Services;
 
 namespace TarefasApp.Views
 {
-    // A interface IQueryAttributable permite que a página receba dados via URL de navegação.
+    
     [QueryProperty(nameof(TarefaId), "TarefaId")]
     public partial class DetalhePage : ContentPage
     {
@@ -43,7 +41,7 @@ namespace TarefasApp.Views
                 if (confirmar)
                 {
                     TarefaRepository.RemoverTarefa(_tarefa);
-                    await Shell.Current.GoToAsync(".."); // Navega para a página anterior
+                    await Shell.Current.GoToAsync(".."); 
                 }
             }
         }

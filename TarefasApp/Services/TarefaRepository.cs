@@ -1,18 +1,17 @@
-﻿// Local: Services/TarefaRepository.cs
-
-using System.Collections.ObjectModel;
+﻿using System.Collections.ObjectModel;
 using TarefasApp.Models;
 
 namespace TarefasApp.Services
 {
     public static class TarefaRepository
     {
-        // Usamos ObservableCollection para que a UI possa ser notificada das alterações.
+        
         public static ObservableCollection<Tarefa> Tarefas { get; private set; } = new ObservableCollection<Tarefa>
         {
-            // Dados de exemplo para iniciar
-            new Tarefa { Titulo = "Comprar Leite", Descricao = "Ir ao mercado comprar leite integral.", Prioridade = "Média" },
-            new Tarefa { Titulo = "Estudar .NET MAUI", Descricao = "Finalizar o projeto da lista de tarefas.", Prioridade = "Alta" }
+            
+            new Tarefa { Titulo = "Entregar projeto tuller", Descricao = "Projeto feito por Cauã Barros da Costa e Eduardo Miranda", Prioridade = "Alta" },
+            new Tarefa { Titulo = "Estudar .NET MAUI", Descricao = "Finalizar o projeto da lista de tarefas.", Prioridade = "Média" },
+            new Tarefa { Titulo = "Próxima nota", Descricao = "esperando próximo tp do tuller", Prioridade = "Baixa" }
         };
 
         public static ObservableCollection<Tarefa> ObterTodasTarefas()
