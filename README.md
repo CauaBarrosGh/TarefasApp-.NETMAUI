@@ -1,6 +1,6 @@
 # TarefasApp
 
-Este é um projeto desenvolvido como parte do **Trabalho Prático 02** da disciplina, utilizando **.NET MAUI** para criar uma aplicação de lista de tarefas simples com funcionalidades completas de navegação e edição.
+Este é um projeto desenvolvido utilizando **.NET MAUI** para criar uma aplicação de lista de tarefas simples com funcionalidades completas de navegação e edição.
 
 ## 📝 Descrição do Projeto
 
